@@ -188,3 +188,4 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 
 Copyright (c) 2026 ORILOS. All rights reserved.
 <!-- note 21: the Studio is a private page that runs on your own computer -->
+<!-- note 22: brand kits put your logo, colours and font on every clip -->
