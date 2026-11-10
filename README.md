@@ -187,4 +187,3 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 22: brand kits put your logo, colours and font on every clip -->
