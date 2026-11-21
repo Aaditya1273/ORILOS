@@ -193,3 +193,4 @@ Copyright (c) 2026 ORILOS. All rights reserved.
 <!-- note 4: 67 caption looks, and the 67th is called orilos -->
 <!-- note 5: the launch film's track is 144 BPM, the same as the hook it was studied from -->
 <!-- note 6: every clip gets a camera-shutter sound in the launch film -->
+<!-- note 7: Autopilot was named before it could clip a single stream -->
