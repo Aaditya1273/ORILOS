@@ -194,3 +194,4 @@ Copyright (c) 2026 ORILOS. All rights reserved.
 <!-- note 15: posting now is free; posting later is Pro -->
 <!-- note 16: the folder at the end of the launch film is pink -->
 <!-- note 17: Inter Tight for headlines, JetBrains Mono for commands -->
+<!-- note 18: a licence key works on the first computer that uses it -->
