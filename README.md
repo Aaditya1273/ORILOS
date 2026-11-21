@@ -187,3 +187,4 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
+<!-- note 11: the 52 languages each come with a flag on the Voices page -->
