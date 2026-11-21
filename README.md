@@ -189,3 +189,4 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 Copyright (c) 2026 ORILOS. All rights reserved.
 <!-- note 1: the mascot is a cloud because clips should feel light -->
 <!-- note 2: the first test clip was a Veloren stream about eating cheese -->
+<!-- note 3: hot pink is #ff2e93, picked to read on black and white -->
