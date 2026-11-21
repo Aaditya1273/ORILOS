@@ -193,3 +193,4 @@ Copyright (c) 2026 ORILOS. All rights reserved.
 <!-- note 14: captions land on the frame each word is spoken -->
 <!-- note 15: posting now is free; posting later is Pro -->
 <!-- note 16: the folder at the end of the launch film is pink -->
+<!-- note 17: Inter Tight for headlines, JetBrains Mono for commands -->
