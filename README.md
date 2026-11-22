@@ -120,6 +120,12 @@ ORILOS is on PyPI as [`orilos-mcp`](https://pypi.org/project/orilos-mcp/) for Py
 
 Full guide: **[orilos.pages.dev/docs](https://orilos.pages.dev/docs)**
 
+| Start here | Then |
+|---|---|
+| [Quickstart](https://orilos.pages.dev/docs/quickstart) | [Captions](https://orilos.pages.dev/docs/captions) · [Voices](https://orilos.pages.dev/docs/voices) · [Pro edits](https://orilos.pages.dev/docs/pro-edits) |
+| [Your first clip](https://orilos.pages.dev/docs/first-clip) | [Posting](https://orilos.pages.dev/docs/posting) · [Scheduling](https://orilos.pages.dev/docs/scheduling) · [Autopilot](https://orilos.pages.dev/docs/autopilot) |
+| [Connect your AI app](https://orilos.pages.dev/docs/connect) | [Tools reference](https://orilos.pages.dev/docs/tools) · [CLI](https://orilos.pages.dev/docs/cli) · [FAQ](https://orilos.pages.dev/docs/faq) |
+
 ### On claude.ai, web and phone
 
 ORILOS Connect links claude.ai to ORILOS on your computer. The clipping still runs on your machine; only the conversation travels.
