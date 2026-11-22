@@ -178,6 +178,12 @@ npm run build     # production build in dist/
 
 The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cache headers live in `public/_headers`.
 
+## Help
+
+- Something not working? Run `uvx orilos-mcp doctor` first, then see **[Troubleshooting](https://orilos.pages.dev/docs/troubleshooting)**.
+- Found a bug in the website or docs? Open an issue in this repository.
+- Anything else, including billing and refunds: **[aaditya@agentmd.tech](mailto:aaditya@agentmd.tech)**.
+
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
