@@ -139,6 +139,16 @@ ORILOS Connect links claude.ai to ORILOS on your computer. The clipping still ru
 
 Keep `connect` running while you use it. Guide: **[orilos.pages.dev/docs/claude-web](https://orilos.pages.dev/docs/claude-web)**
 
+## Privacy
+
+Clipping runs on your computer. Your videos, transcripts, clips and platform keys stay there; keys live in your OS keychain and are never shown to your AI.
+
+- **A licence check**, at most once a day and only if you activated a key, sends the key, your computer's name and a random ID for that computer. Nothing about your videos.
+- **With ORILOS Connect**, the messages between claude.ai and ORILOS (tool requests and their results) pass through `orilos.pages.dev` on their way to your computer. They are relayed, not stored.
+- **Your account** holds only what billing needs. Paddle handles payments; we never see your card. No ads, no tracking cookies.
+
+Full details: **[orilos.pages.dev/docs/privacy](https://orilos.pages.dev/docs/privacy)**
+
 ## This repository
 
 The public home of ORILOS: the website, the docs, accounts and billing, ORILOS Connect and the Claude Code plugin. The clipping engine itself ships on PyPI as `orilos-mcp`.
