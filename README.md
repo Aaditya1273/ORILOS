@@ -187,5 +187,4 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 9: the Studio calendar stars each platform's best hours -->
 <!-- note 10: no watermark, on any plan, ever -->
