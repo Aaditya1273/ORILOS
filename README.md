@@ -187,7 +187,6 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 3: hot pink is #ff2e93, picked to read on black and white -->
 <!-- note 4: 67 caption looks, and the 67th is called orilos -->
 <!-- note 5: the launch film's track is 144 BPM, the same as the hook it was studied from -->
 <!-- note 6: every clip gets a camera-shutter sound in the launch film -->
