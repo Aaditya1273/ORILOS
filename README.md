@@ -187,7 +187,6 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 17: Inter Tight for headlines, JetBrains Mono for commands -->
 <!-- note 18: a licence key works on the first computer that uses it -->
 <!-- note 19: the clip finder reads chat spikes, loud moments and viewer clips -->
 <!-- note 20: long video in, shorts out -->
