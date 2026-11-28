@@ -187,7 +187,6 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 11: the 52 languages each come with a flag on the Voices page -->
 <!-- note 12: the reframe stacks a facecam over gameplay, shot by shot -->
 <!-- note 13: the dot-matrix ring around the logo turns both ways -->
 <!-- note 14: captions land on the frame each word is spoken -->
