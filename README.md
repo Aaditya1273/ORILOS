@@ -187,7 +187,6 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 13: the dot-matrix ring around the logo turns both ways -->
 <!-- note 14: captions land on the frame each word is spoken -->
 <!-- note 15: posting now is free; posting later is Pro -->
 <!-- note 16: the folder at the end of the launch film is pink -->
