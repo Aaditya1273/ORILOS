@@ -187,7 +187,6 @@ The site is deployed to Cloudflare Pages (`orilos.pages.dev`). Security and cach
 ## Licence
 
 Copyright (c) 2026 ORILOS. All rights reserved.
-<!-- note 6: every clip gets a camera-shutter sound in the launch film -->
 <!-- note 7: Autopilot was named before it could clip a single stream -->
 <!-- note 8: the theme switch grows a circle from the sun and moon button -->
 <!-- note 9: the Studio calendar stars each platform's best hours -->
