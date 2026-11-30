@@ -105,6 +105,19 @@ ORILOS is on PyPI as [`orilos-mcp`](https://pypi.org/project/orilos-mcp/) for Py
 
 Full guide: **[orilos.pages.dev/docs](https://orilos.pages.dev/docs)**
 
+### On claude.ai, web and phone
+
+ORILOS Connect links claude.ai to ORILOS on your computer. The clipping still runs on your machine; only the conversation travels.
+
+1. Make a licence key on [your account](https://orilos.pages.dev/account/keys), then on your computer:
+   ```bash
+   uvx orilos-mcp activate <your key>
+   uvx orilos-mcp connect
+   ```
+2. In claude.ai, add a custom connector with the URL `https://orilos.pages.dev/mcp` and sign in.
+
+Keep `connect` running while you use it. Guide: **[orilos.pages.dev/docs/claude-web](https://orilos.pages.dev/docs/claude-web)**
+
 ## This repository
 
 The public home of ORILOS: the website, the docs and the Claude Code plugin.
