@@ -50,9 +50,9 @@ You tell the AI you already use: *"clip this"* and a link. ORILOS does the rest.
 | **Captions every word** | 67 caption looks. Any script: Hindi, Arabic, Chinese, Japanese, Korean, Thai, Russian and more. |
 | **Edits like a pro** | Jump cuts, punch-in zooms, lit keywords, sound hits, a progress bar, all inside each app's safe zone. |
 | **Speaks** | A spoken hook in 52 languages, with free voices that run offline. |
-| **Your brand** | Your logo, colours and font on every clip. Never an ORILOS watermark. |
+| **Your brand** | Your logo, colours and font on every clip. Never an ORILOS watermark. *(Pro)* |
 | **Posts everywhere** | TikTok, Reels, Shorts, X, LinkedIn, Facebook, Threads, Pinterest and Bluesky. Now, or at each platform's best hours. |
-| **Autopilot** | Watches your Twitch, Kick or YouTube channel and clips every stream while you sleep. |
+| **Autopilot** | Watches your Twitch, Kick or YouTube channel and clips every stream while you sleep. *(Pro)* |
 | **Studio** | A private page on your computer to watch, approve, edit and drag clips onto a calendar. |
 
 ## How it works
@@ -79,6 +79,21 @@ Your AI is the creative director. ORILOS is its editing suite. Your videos, clip
     </td>
   </tr>
 </table>
+
+## Plans
+
+| | Free | Pro | Team |
+|---|---|---|---|
+| Price | $0 | $19 a month, or $15 a month billed yearly | $59 a month, or $49 a month billed yearly |
+| Clips | Unlimited, on your computer | Unlimited | Unlimited |
+| Caption styles | 12 | All 67 | All 67 |
+| Posting | Post now to 9 platforms | Plus best-time scheduling and the Studio calendar | Same as Pro |
+| Brand kits | | 1 | Up to 10 |
+| Autopilot | | 3 channels | Up to 10 channels |
+| Spoken hooks and voiceovers | | 52 languages | 52 languages |
+| Computers | 1 | 3 | 15 |
+
+No watermark on any plan. Details and checkout: **[orilos.pages.dev/pricing](https://orilos.pages.dev/pricing)**
 
 ## Get started
 
