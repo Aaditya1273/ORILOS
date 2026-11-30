@@ -135,19 +135,23 @@ Keep `connect` running while you use it. Guide: **[orilos.pages.dev/docs/claude-
 
 ## This repository
 
-The public home of ORILOS: the website, the docs and the Claude Code plugin.
+The public home of ORILOS: the website, the docs, accounts and billing, ORILOS Connect and the Claude Code plugin. The clipping engine itself ships on PyPI as `orilos-mcp`.
 
 | Path | What |
 |---|---|
 | `src/landing/` | The landing page at `/` |
 | `src/docs/` | The docs at `/docs`: content, search and the tools reference |
 | `src/ui/`, `src/lib/` | The ORILOS web app at `/app` (BYOK, runs in your browser) |
+| `src/account/` | Sign-in, the workspace, licence keys, billing and the Plugin page at `/account` |
+| `functions/` | Cloudflare Pages Functions: Google sign-in, licence checks, Paddle checkout and webhooks, OAuth and the `/mcp` endpoint for ORILOS Connect |
+| `bridge/` | The ORILOS Connect relay: a Durable Object that links claude.ai to the app on your computer |
+| `migrations/` | The D1 database schema |
 | `src/theme.css` | Brand tokens: black, white and hot pink, Inter Tight, Inter and JetBrains Mono |
 | `public/` | Clips, images, logos and the mascot |
 | `.claude-plugin/`, `plugin/` | The Claude Code plugin marketplace |
 | `scripts/reel.sh` | Rebuilds the landing clip reel from finished clips |
 
-Built with React 19, TypeScript and Vite. No backend.
+Built with React 19, TypeScript and Vite, on Cloudflare Pages with Pages Functions, D1 and a Durable Object. Payments by Paddle.
 
 ```bash
 npm install
