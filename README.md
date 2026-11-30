@@ -15,6 +15,7 @@
   <a href="https://orilos.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-orilos.pages.dev-ff2e93?style=flat-square&labelColor=000"></a>
   <a href="https://orilos.pages.dev/docs"><img alt="Docs" src="https://img.shields.io/badge/docs-read-ffffff?style=flat-square&labelColor=000"></a>
   <a href="https://orilos.pages.dev/docs/connect"><img alt="Works with Claude Code and Codex" src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex-ffffff?style=flat-square&labelColor=000"></a>
+  <a href="https://pypi.org/project/orilos-mcp/"><img alt="PyPI" src="https://img.shields.io/pypi/v/orilos-mcp?style=flat-square&labelColor=000&color=ff2e93"></a>
   <img alt="Windows, macOS, Linux" src="https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-ffffff?style=flat-square&labelColor=000">
 </p>
 
@@ -48,7 +49,7 @@ You tell the AI you already use: *"clip this"* and a link. ORILOS does the rest.
 | **Frames for 9:16** | Follows the speaker, stacks a facecam over gameplay, or fits a wide shot. Shot by shot. |
 | **Captions every word** | 67 caption looks. Any script: Hindi, Arabic, Chinese, Japanese, Korean, Thai, Russian and more. |
 | **Edits like a pro** | Jump cuts, punch-in zooms, lit keywords, sound hits, a progress bar, all inside each app's safe zone. |
-| **Speaks** | A spoken hook in 53 languages, with free voices that run offline. |
+| **Speaks** | A spoken hook in 52 languages, with free voices that run offline. |
 | **Your brand** | Your logo, colours and font on every clip. Never an ORILOS watermark. |
 | **Posts everywhere** | TikTok, Reels, Shorts, X, LinkedIn, Facebook, Threads, Pinterest and Bluesky. Now, or at each platform's best hours. |
 | **Autopilot** | Watches your Twitch, Kick or YouTube channel and clips every stream while you sleep. |
@@ -100,7 +101,7 @@ In Claude Code you can also add it as a plugin from this repository:
 /plugin install orilos@orilos
 ```
 
-> **Release status:** the ORILOS package is being published. Until it is live, the install command above will not resolve. Watch this repository for the release.
+ORILOS is on PyPI as [`orilos-mcp`](https://pypi.org/project/orilos-mcp/) for Python 3.11 to 3.14 on Windows, macOS and Linux. Check your setup any time with `uvx orilos-mcp doctor`.
 
 Full guide: **[orilos.pages.dev/docs](https://orilos.pages.dev/docs)**
 
